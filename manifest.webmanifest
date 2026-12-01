@@ -1,0 +1,1 @@
+{"name":"ChatSweep — Conversation cleaner","short_name":"ChatSweep","start_url":"./","display":"standalone","background_color":"#0e1119","theme_color":"#10131c","description":"A clean workspace for managing your ChatGPT conversation history.","icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
