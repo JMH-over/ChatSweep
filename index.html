@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10131c"><meta name="description" content="Clean up your ChatGPT conversations effortlessly.">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./styles.css">
+<title>ChatSweep — Conversation cleaner</title>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./"><span class="logo">✦</span> ChatSweep</a><button id="themeBtn" class="icon-btn" aria-label="Toggle theme">☼</button></header>
+<main class="wrap">
+<section class="hero"><p class="eyebrow">YOUR CHAT HISTORY, UNDER CONTROL</p><h1>A little less clutter.<br><span>A lot more clarity.</span></h1><p class="sub">Find, sort and select conversations in one clean workspace.</p></section>
+<section class="notice"><strong>Demo mode</strong><span>This preview uses sample conversations only. It is not connected to your ChatGPT account and cannot delete real chats.</span></section>
+<section class="toolbar"><label class="search">⌕ <input id="search" type="search" placeholder="Search conversations…" autocomplete="off"></label><select id="dateFilter" aria-label="Filter by date"><option value="all">Any time</option><option value="week">Last 7 days</option><option value="month">Last 30 days</option><option value="older">Older</option></select><select id="sort" aria-label="Sort conversations"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="az">Title A–Z</option></select></section>
+<section class="list-head"><label class="checkline"><input type="checkbox" id="selectAll"> Select all</label><span id="totalLabel">0 conversations</span></section>
+<div id="conversationList" class="conversation-list"></div>
+<section id="empty" class="empty" hidden><div>☁</div><h3>No conversations found</h3><p>Try another search or filter.</p></section>
+<footer class="actionbar"><span id="selectedCount">0 selected</span><button id="clearBtn" class="danger" disabled>Remove selected <span>→</span></button></footer>
+</main>
+<div id="modal" class="modal" hidden><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-icon">!</div><h2 id="modalTitle">Remove selected samples?</h2><p>This only removes sample items from this preview. No ChatGPT conversations will be affected.</p><div class="dialog-actions"><button id="cancelBtn" class="secondary">Keep them</button><button id="confirmBtn" class="danger">Remove samples</button></div></div></div>
+<script src="./app.js"></script>
+</body></html>
